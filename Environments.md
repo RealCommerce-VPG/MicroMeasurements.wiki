@@ -8,6 +8,10 @@ Serves:
   - Web: 54.69.79.238
   - App: ??
 
+- Prod:
+  - Web: 54.86.168.8
+  - App: 34.232.117.37 ??
+
 
 Environments:
 - Monarch Dev: http://dev.monarch.micro-measurements.com/pca/  (52.11.117.143)

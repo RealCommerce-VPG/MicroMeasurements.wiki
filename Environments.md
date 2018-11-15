@@ -1,12 +1,12 @@
 
 Serves:
 - Dev:
-  -- Web: 54.203.154.47
-  -- App: 54.244.151.130
+  - Web: 54.203.154.47
+  - App: 54.244.151.130
 
--Staging:
-  -- Web: 54.69.79.238
-  -- App: ??
+- Staging:
+  - Web: 54.69.79.238
+  - App: ??
 
 
 Environments:

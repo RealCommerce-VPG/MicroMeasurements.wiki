@@ -13,3 +13,12 @@ Environments:
 - Monarch Dev: http://dev.monarch.micro-measurements.com/pca/  (52.11.117.143)
 - Monarch Search: http://dev.search.micro-measurements.com/ (54.203.154.47)
 - Old website: http://www.vishaypg.com/micro-measurements/ (98.101.180.207)
+- Old Monarch: http://stage.micro-measurements.com/
+```
+      'database' => 'mm_stage',
+      'username' => 'vpg',
+      'password' => 'xxx',
+      'host' => '52.36.162.139 ',
+      'port' => '',
+      'driver' => 'mysql',
+```

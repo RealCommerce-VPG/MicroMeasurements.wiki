@@ -21,7 +21,7 @@ Environments:
       'driver' => 'mysql',
 ```
 - Old website: http://www.vishaypg.com/micro-measurements/ (98.101.180.207)
-- Old Monarch: http://stage.micro-measurements.com/
+- http://stage.micro-measurements.com/ && http://admin.micro-measurements.com/
 ```
       'database' => 'mm_stage',
       'username' => 'vpg',

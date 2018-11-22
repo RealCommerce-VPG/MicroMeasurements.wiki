@@ -8,7 +8,7 @@ Web server, Monarch products:
 4. Create `sites/default/files` folder.
 5. Under folder above, create `custom_search`, `ctools`, `composer`, `honeypot`, `feeds`, `css` and `js` folders.
 6. Assign ownership of `sites/default/files` and all sub folders to `apache`: 
-   `**chown -R apache:apache sites/default/files**`
+   **`chown -R apache:apache sites/default/files`**
 7. Enter `sites/all/modules` folder.
 8. Clone `vpg-d7-module-pca-client-dev` repository and rename folder to `pca_client`.
 9. Clone `vpg-d7-module-mm-calcs-dev` repository and rename folder to `vpg_mm_calculator`.

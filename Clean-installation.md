@@ -11,9 +11,10 @@ Web server, Monarch products:
    **`chown -R apache:apache sites/default/files`**
 - Enter `sites/all/modules` folder.
 - Clone `mm_docs` repository.
-- Clone `vpg-d7-module-pca-client-dev` repository and rename folder to `pca_client`.
 - Clone `vpg-d7-module-mm-calcs-dev` repository and rename folder to `vpg_mm_calculator`.
 - Clone `vpg-d7-vpg_docs-mm_dev` repository and rename folder to `vpg_docs`.
+- Clone `vpg-d7-module-pca-client-dev` repository and rename folder to `pca_client`.
+- Under `pca_client` checkout `dev` branch.
 - Assign ownership of above modules to `ec2-user`: 
     **`chown -R ec2-user:ec2-user mm_docs pca_client vpg_mm_calculator vpg_docs`**
 - Enter `sites/all/libraries` folder.

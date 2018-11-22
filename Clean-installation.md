@@ -2,7 +2,7 @@ Note: all commands should run using `sudo`.
 
 Web server, Monarch products:
 
-1. Got to `/var/www/html'.
+1. Got to `/var/www/html`.
 2. Git clone `vpg-monarch-mm` repository.
 3. Enter cloned repository directory.
 4. Create `sites/default/files` folder.

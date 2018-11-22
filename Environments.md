@@ -15,6 +15,9 @@
   - App: 34.232.117.37 ??
   - MySql: 54.172.31.199
 
+- Monarch Dev:
+  - Web: 52.11.117.143
+  - MySql: 52.36.162.139
 
 ### Environments:
 - Monarch Dev: http://dev.monarch.micro-measurements.com/pca/  (52.11.117.143)

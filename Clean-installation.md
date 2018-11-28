@@ -1,3 +1,5 @@
+## Web server:
+
 Note: all commands should run using `sudo`.
 
 Web server, Monarch products:
@@ -24,4 +26,5 @@ Web server, Monarch products:
 - Assign ownership of above librariesto `ec2-user`: 
     **`chown -R ec2-user:ec2-user pca_client vpg_mm_calculator vpg_docs`**
 - Configure Apache.
+- Install MongoDb driver for PHP 7.
 

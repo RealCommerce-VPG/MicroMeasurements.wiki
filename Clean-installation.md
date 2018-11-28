@@ -27,4 +27,5 @@ Web server, Monarch products:
     **`chown -R ec2-user:ec2-user pca_client vpg_mm_calculator vpg_docs`**
 - Configure Apache.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
+- Using Drush, set `'pca_client_access_key'.
 

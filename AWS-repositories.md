@@ -1,12 +1,12 @@
 ## Monarch:
 
-- Modules:
+### Modules:
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-monarch-mm 
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-module-pca-client-dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-module-mm-calcs-dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-vpg_docs-mm_dev
 
-- Libraries:
+### Libraries:
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-library-pca-client-dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-library-mm-calcs-dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-vpg_docs-lib-mm_dev

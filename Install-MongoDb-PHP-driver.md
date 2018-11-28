@@ -1,0 +1,16 @@
+- Install required dependencies: `yum install git php-devel make gcc openssl-devel`
+- Build the driver:
+  - `cd /tmp`
+  - `git clone https://github.com/mongodb/mongo-php-driver.git`
+  - `cd mongo-php-driver/`
+  - `git checkout v1.5`
+  - git submodule update --init
+  - phpize
+  - `./configure --with-php-config=/usr/bin/php-config --with-mongodb-ssl=openssl`
+  - `sudo make install`
+- Configure php.ini: add `"extension=mongodb.so"`
+- Restart Apache: `systemctl restart httpd.service`
+- If using PHP 7, restart `php-fpm` : `sudo systemctl restart php-fpm`
+- At `devel/phpinfo`, verify mongoDB support is enabled:
+
+![chrome_gethj6ya2t](https://user-images.githubusercontent.com/17882245/49148228-78b53280-f30f-11e8-8304-2a6df7b27ef7.png)

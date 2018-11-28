@@ -11,10 +11,10 @@
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-library-mm-calcs-dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-d7-vpg_docs-lib-mm_dev
 
-Rick (Resource space):
+## Rick (Resource space):
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/mm_docs
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg_api_dev
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/pdms-rs-connector_dev
 
-Tom (PCA import):
+## Tom (PCA import):
 - https://git-codecommit.us-west-2.amazonaws.com/v1/repos/vpg-pca-mongo-import

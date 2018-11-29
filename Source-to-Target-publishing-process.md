@@ -7,3 +7,6 @@
 - Move `mm.sql` to Target site, `/tmp` folder.
 - On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/mm.sql`
 - Flash caches.
+
+
+Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)

@@ -1,6 +1,6 @@
 ### Drupal site - default DB:
 
-- On both Drupal sites, install Drush 8.1.6: 
+- On both sites (under `/var/www/html/[site folder]`), install Drush 8.1.6: 
 `sudo composer require drush/drush:8.1.6`
 - On Source site, backup DB: 
 `sudo /var/www/html/[site folder]/vendor/drush/drush/drush sql-dump --data-only --extra='--replace' > /tmp/mm.sql`

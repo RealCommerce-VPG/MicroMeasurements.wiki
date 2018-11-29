@@ -5,5 +5,5 @@
 - On Source site, backup DB: 
 `sudo /var/www/html/[site folder]/vendor/drush/drush/drush sql-dump --data-only --extra='--replace' > /tmp/mm.sql`
 - Move `mm.sql` to Target site, `/tmp` folder.
-- On target site, import DB: /var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/mm.sql`
+- On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/mm.sql`
 - Flash caches.

@@ -2,7 +2,7 @@
 
 Note: all commands should run using **`sudo`**.
 
-Web server, Monarch products:
+### Web server:
 
 - Got to `/var/www/html`.
 - Git clone `vpg-monarch-mm` repository.

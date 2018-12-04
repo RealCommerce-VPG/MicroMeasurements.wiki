@@ -29,6 +29,7 @@ _Note_: all commands should run using **`sudo`**.
 - If `NodeJS` is not installed already, install it using [nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/). Use `6.12` version.
 - Under `sites/all/libraries/vpg_mm_calculator`, run `npm i`.
 - Assign ownership of `node_modules` to `ec2-user`: **`chown -R ec2-user:ec2-user node_modules/`**
+- Configure `sites/default/settings.php` with 3 DBs (default, pca and mongodb).
 - Configure Apache.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
 - Using Drush, set `'pca_client_access_key'.

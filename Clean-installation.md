@@ -12,6 +12,7 @@ _Note_: all commands should run using **`sudo`**.
 - Assign ownership of `sites/default/files` and all sub folders to `apache`: 
    **`chown -R apache:apache sites/default/files`**
 - Enter `sites/all/modules` folder.
+- If exists, delete `mm_docs` folder.
 - Clone `mm_docs` repository.
 - Clone `vpg-d7-module-mm-calcs-dev` repository and rename folder to `vpg_mm_calculator`.
 - Clone `vpg-d7-vpg_docs-mm_dev` repository and rename folder to `vpg_docs`.

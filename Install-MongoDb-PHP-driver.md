@@ -7,6 +7,7 @@
   - `git submodule update --init`
   - `phpize`
   - `./configure --with-php-config=/usr/bin/php-config --with-mongodb-ssl=openssl`
+  - `make all`
   - `sudo make install`
 - Configure php.ini: add `"extension=mongodb.so"`
 - Restart Apache: `systemctl restart httpd.service`

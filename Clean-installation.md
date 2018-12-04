@@ -1,6 +1,6 @@
 ## Web server:
 
-Note: all commands should run using ###sudo.
+Note: all commands should run using ### sudo.
 
 Web server, Monarch products:
 

@@ -6,6 +6,8 @@ Web server, Monarch products:
 
 - Got to `/var/www/html`.
 - Git clone `vpg-monarch-mm` repository.
+- Rename cloned folder to whatever we need (`mm_latest` for example).
+- Assign ownership of cloned folder and all sub folders to `ec2-user`: **`chown -R ec2-user:ec2-user mm_latest/`**
 - Enter cloned repository directory.
 - Create `sites/default/files` folder.
 - Under folder above, create `custom_search`, `ctools`, `composer`, `honeypot`, `feeds`, `css` and `js` folders.

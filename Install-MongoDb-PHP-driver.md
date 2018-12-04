@@ -4,8 +4,8 @@
   - `git clone https://github.com/mongodb/mongo-php-driver.git`
   - `cd mongo-php-driver/`
   - `git checkout v1.5`
-  - git submodule update --init
-  - phpize
+  - `git submodule update --init`
+  - `phpize`
   - `./configure --with-php-config=/usr/bin/php-config --with-mongodb-ssl=openssl`
   - `sudo make install`
 - Configure php.ini: add `"extension=mongodb.so"`

@@ -27,7 +27,7 @@ _Note_: all commands should run using **`sudo`**.
 - Assign ownership of above librariesto `ec2-user`: 
     **`chown -R ec2-user:ec2-user pca_client vpg_mm_calculator vpg_docs`**
 - If `npm` is not installed already, install it using [nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/).
-- Under `sites/all/librariesvpg_mm_calculator`, run `npm i`.
+- Under `sites/all/libraries/vpg_mm_calculator`, run `npm i`.
 - Configure Apache.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
 - Using Drush, set `'pca_client_access_key'.

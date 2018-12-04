@@ -1,8 +1,6 @@
 ## Web server:
 
-Note: all commands should run using **`sudo`**.
-
-### Web server:
+### Note: all commands should run using **`sudo`**.
 
 - Got to `/var/www/html`.
 - Git clone `vpg-monarch-mm` repository.

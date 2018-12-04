@@ -26,7 +26,7 @@ _Note_: all commands should run using **`sudo`**.
 - Clone `vpg-d7-vpg_docs-lib-mm_dev` repository and rename folder to `vpg_docs`.
 - Assign ownership of above librariesto `ec2-user`: 
     **`chown -R ec2-user:ec2-user pca_client vpg_mm_calculator vpg_docs`**
-- If `npm` is not installed already, install it using [nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/).
+- If `NodeJS` is not installed already, install it using [nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/). Use `4.4.5` version.
 - Under `sites/all/libraries/vpg_mm_calculator`, run `npm i`.
 - Configure Apache.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).

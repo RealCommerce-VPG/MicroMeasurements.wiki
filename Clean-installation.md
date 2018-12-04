@@ -9,8 +9,8 @@ Web server, Monarch products:
 - Rename cloned folder to whatever we need (`mm_latest` for example).
 - Assign ownership of cloned folder and all sub folders to `ec2-user`: **`chown -R ec2-user:ec2-user mm_latest/`**
 - Enter cloned repository directory.
-- Create `sites/default/files` folder.
-- Under folder above, create `custom_search`, `ctools`, `composer`, `honeypot`, `feeds`, `css` and `js` folders.
+- Create `sites/default/files` folder: **`mkdir sites/default/files`**
+- Under folder above, create `custom_search`, `ctools`, `composer`, `honeypot`, `feeds`, `css` and `js` folders: **`mkdir custom_search ctools composer honeypot feeds css js`**
 - Assign ownership of `sites/default/files` and all sub folders to `apache`: 
    **`chown -R apache:apache sites/default/files`**
 - Enter `sites/all/modules` folder.

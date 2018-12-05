@@ -13,8 +13,12 @@ Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### Drupal site - PCA DB:
 
-?
+- On Source site, backup DB: 
+`sudo /var/www/html/[site folder]/vendor/drush/drush/drush sql-dump --data-only --database=pca_lookup --extra='--replace --skip-comments' > /tmp/pca_lookup.sql`
+- Move `pca_lookup.sql` to Target site, `/tmp` folder.
+- On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/pca_lookup.sql`
 
+Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### MongoDB:
 

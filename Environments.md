@@ -4,7 +4,7 @@
   - Web: 54.203.154.47
   - App: 54.244.151.130
   - Auth: 52.36.162.139
-  - MongoDB cluster: 
+  - MongoDB replica: `jle`
 
 - Staging:
   - Web: 54.69.79.238
@@ -15,6 +15,7 @@
   - Web: 54.86.168.8, MongoDB `johnny-thunder.vpg-web.com`
   - App: 34.232.117.37, MongoDB `ambush-bug.vpg-web.com`
   - Auth: 54.172.31.199, MongoDB `earth-1.vpg-web.com`
+  - MongoDB replica: `earth-1`
 
 - Monarch Dev:
   - Web: 52.11.117.143

@@ -8,5 +8,16 @@
 - On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/mm.sql`
 - Flash caches.
 
-
 Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
+
+
+### Drupal site - PCA DB:
+
+?
+
+
+### MongoDB:
+
+?
+
+Reference: [MongoDB backup and restore](https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/)

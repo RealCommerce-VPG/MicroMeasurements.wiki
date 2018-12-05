@@ -12,10 +12,9 @@
   - Auth: 52.36.162.139
 
 - Prod:
-  - Web: 54.86.168.8
-  - App: 34.232.117.37
-  - Auth: 54.172.31.199
-  - MongoDB cluster: `johnny-thunder.vpg-web.com,  ambush-bug.vpg-web.com, earth-1.vpg-web.com`
+  - Web: 54.86.168.8, MongoDB `johnny-thunder.vpg-web.com`
+  - App: 34.232.117.37, MongoDB `ambush-bug.vpg-web.com`
+  - Auth: 54.172.31.199, MongoDB `earth-1.vpg-web.com`
 
 - Monarch Dev:
   - Web: 52.11.117.143

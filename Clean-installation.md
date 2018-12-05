@@ -32,5 +32,5 @@ _Note_: all commands should run using **`sudo`**.
 - Configure `sites/default/settings.php` with 3 DBs (default, pca and mongodb).
 - Configure Apache.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
-- Using Drush, set `pca_client_access_key`.
+- Using Drush, set `pca_client_access_key` (running Cron should set it as well).
 

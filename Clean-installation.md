@@ -30,7 +30,7 @@ _Note_: all commands should run using **`sudo`**.
 - Under `sites/all/libraries/vpg_mm_calculator`, run `npm i`.
 - Assign ownership of `node_modules` to `ec2-user`: **`chown -R ec2-user:ec2-user node_modules/`**
 - Configure `sites/default/settings.php` with 3 DBs (default, pca and mongodb).
-- Configure Apache.
+- Configure Apache. When done, restart `httpd` and `php-fpm`.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
 - Using Drush, set `pca_client_access_key` (running Cron should set it as well).
 - PCA client configuration: `/admin/config/content/pca_client`

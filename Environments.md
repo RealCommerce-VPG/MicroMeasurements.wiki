@@ -21,6 +21,13 @@
   - Web: 52.11.117.143
   - Auth: 52.36.162.139
 
+### PCA Admin (Drupal):
+
+ - Dev (`54.244.151.130 www/pca-drupal`): http://dev.pca.vpg-web.com
+ - Prod (`34.232.117.37 www/pca-d7`): https://products.vpg-web.com
+
+  Credentials: sagivl | VPGwebVPG
+
 ### Environments:
 - Monarch Dev: http://dev.monarch.micro-measurements.com/pca/  (52.11.117.143)
 - Monarch Search: http://dev.search.micro-measurements.com/ (54.203.154.47)

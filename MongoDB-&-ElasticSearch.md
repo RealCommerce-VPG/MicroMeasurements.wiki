@@ -7,7 +7,7 @@
 
 
 ---------------------------------------------------------------------------------------
-###Reference:
+### Reference:
 - [Guide](https://medium.com/@xoor/indexing-mongodb-with-elasticsearch-2c428b676343)
 - [mongo-connector](https://github.com/yougov/mongo-connector/blob/2.5.1/README.rst#installation)
 

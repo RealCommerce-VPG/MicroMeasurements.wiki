@@ -33,6 +33,8 @@ _Note_: all commands should run using **`sudo`**.
 - Configure Apache. When done, restart `httpd` and `php-fpm`.
 - [Install MongoDb PHP driver](https://github.com/RealCommerce-VPG/MicroMeasurements/wiki/Install-MongoDb-PHP-driver).
 - Using Drush, set `pca_client_access_key` (running Cron should set it as well).
-- PCA client configuration: `/admin/config/content/pca_client`
-- Pull translations
+- Check PCA client configuration: `/admin/config/content/pca_client`
+- Create `sites/default/translations` folder: **`mkdir sites/default/translations`**, with `apache:apache` ownership.
+- As Admin, go to `admin/config/regional/translate/update` and pull latest translations for Drupal modules API.
+
 

@@ -21,11 +21,10 @@ _Note_: all commands should run using **`sudo`**.
 - Assign ownership of above modules to `ec2-user`: 
     **`chown -R ec2-user:ec2-user mm_docs pca_client vpg_mm_calculator vpg_docs`**
 - Enter `sites/all/libraries` folder.
-- Clone `vpg-d7-library-pca-client-dev` repository and rename folder to `pca_client`.
 - Clone `vpg-d7-library-mm-calcs-dev` repository and rename folder to `vpg_mm_calculator`.
 - Clone `vpg-d7-vpg_docs-lib-mm_dev` repository and rename folder to `vpg_docs`.
 - Assign ownership of above libraries to `ec2-user`: 
-    **`chown -R ec2-user:ec2-user pca_client vpg_mm_calculator vpg_docs`**
+    **`chown -R ec2-user:ec2-user vpg_mm_calculator vpg_docs`**
 - If `NodeJS` is not installed already, install it using [nvm](https://nodesource.com/blog/installing-node-js-tutorial-using-nvm-on-mac-os-x-and-ubuntu/). Use `6.12` version.
 - Under `sites/all/libraries/vpg_mm_calculator`, run `npm i`.
 - Assign ownership of `node_modules` to `ec2-user`: **`chown -R ec2-user:ec2-user node_modules/`**

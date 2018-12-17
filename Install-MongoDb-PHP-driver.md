@@ -3,7 +3,7 @@
   - `cd /tmp`
   - `git clone https://github.com/mongodb/mongo-php-driver.git`
   - `cd mongo-php-driver/`
-  - `git checkout v1.5` (if need for MongoDB v2.6, use `v1.4`)
+  - `git checkout v1.5` (if needed for MongoDB v2.6, use `v1.4`)
   - `git submodule update --init`
   - `phpize`
   - `./configure --with-php-config=/usr/bin/php-config --with-mongodb-ssl=openssl`

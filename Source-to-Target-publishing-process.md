@@ -1,11 +1,10 @@
 ### Drupal site - default DB:
 
-- On both sites (under `/var/www/html/[site folder]`), install Drush 8.1.6: 
-`sudo composer require drush/drush:8.1.6`
-- On Source site, backup DB: 
-`sudo /var/www/html/[site folder]/vendor/drush/drush/drush sql-dump --data-only --extra='--replace --skip-comments' > /tmp/mm.sql`
-- Move `mm.sql` to Target site, `/tmp` folder.
-- On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/mm.sql`
+- On both sites verify/install Drush 8.1.6: `sudo composer require drush/drush:8.1.6`
+- Backup source: 
+  `drush sql-dump --data-only --extra='--replace --skip-comments' > mm.sql`
+- Restore target site, import DB: 
+  `drush sql-cli < mm.sql`
 - Flash caches.
 
 Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
@@ -13,15 +12,20 @@ Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### Drupal site - PCA DB:
 
-- On Source site, backup DB: 
-`sudo /var/www/html/[site folder]/vendor/drush/drush/drush sql-dump --data-only --database=pca_lookup --extra='--replace --skip-comments' > /tmp/pca_lookup.sql`
-- Move `pca_lookup.sql` to Target site, `/tmp` folder.
-- On target site, import DB: `/var/www/html/[site folder]/vendor/drush/drush/drush sql-cli < /tmp/pca_lookup.sql`
+- On both sites verify/install Drush 8.1.6: `sudo composer require drush/drush:8.1.6`
+- Backup source: 
+  `drush sql-dump --data-only --database=pca_lookup --extra='--replace --skip-comments' > mm.sql`
+- Restore target site, import DB: 
+  `drush sql-cli --database=pca_lookup < mm.sql`
+- Flash caches.
+
+Note: PCA lookup is static table that my change when data is imported into Mongo.
+Therefore, it can be transferred as a whole (without the --extra='--replace').
 
 Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### MongoDB:
 
-?
+Use Mongo CLI.
 
 Reference: [MongoDB backup and restore](https://docs.mongodb.com/manual/tutorial/backup-and-restore-tools/)

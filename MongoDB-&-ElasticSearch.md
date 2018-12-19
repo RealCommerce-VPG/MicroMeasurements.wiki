@@ -6,9 +6,9 @@
 
 
 ### ES queries examples:
-- ` curl http://localhost:9200/_cat/indices`
-
-- ```
+`curl http://localhost:9200/_cat/indices`
+`curl http://localhost:9200/_cat/nodes`
+```
 curl -XGET 'localhost:9200/blh/overview/_search?from=10&size=100' -d '
 {
     "query" : {

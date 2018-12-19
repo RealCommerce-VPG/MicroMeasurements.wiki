@@ -5,6 +5,17 @@
 ` /usr/local/bin/mongo-connector -m localhost:27017 -t localhost:9200 -d elastic2_doc_manager -a vpg -p vpgtech -v -n vpgt.overview,vpgt.specifications`
 
 
+### ES queries examples:
+- ` curl http://localhost:9200/_cat/indices`
+
+- ```
+curl -XGET 'localhost:9200/blh/overview/_search?from=10&size=100' -d '
+{
+    "query" : {
+        "match_all" : {}
+    }
+}'
+```
 
 ---------------------------------------------------------------------------------------
 ### Reference:

@@ -59,3 +59,5 @@
 ### www.vishaypg.com/micro-measurements/ => www.micro-measurements.com
 
 ...
+
+[Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

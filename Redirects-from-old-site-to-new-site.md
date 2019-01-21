@@ -57,6 +57,8 @@
 ```
 
 ### www.vishaypg.com/micro-measurements/ => www.micro-measurements.com
+
+General redirects:
 ```
 Redirect /micro-measurements https://www.micro-measurements.com
 Redirect /micro-measurements/about-us https://www.micro-measurements.com/about
@@ -78,6 +80,25 @@ Redirect /micro-measurements/installation-accessories/application-kits https://w
 Redirect /micro-measurements/installation-accessories/msds-list https://www.micro-measurements.com/safety-data-sheets-sds
 Redirect /micro-measurements/installation-accessories/protective-coatings https://www.micro-measurements.com/accessories
 Redirect /micro-measurements/installation-accessories/sds-list https://www.micro-measurements.com/safety-data-sheets-sds
+Redirect /micro-measurements/instruments https://www.micro-measurements.com/instruments
+RedirectMatch /micro-measurements/instruments/(.*) https://www.micro-measurements.com/instruments
+Redirect /micro-measurements/photo-stress-plus https://www.micro-measurements.com/photostress
+RedirectMatch /micro-measurements/photo-stress-plus/(.*) https://www.micro-measurements.com/photostress
+Redirect /micro-measurements/press https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2011/(.*) https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2012/(.*) https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2013/(.*) https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2014/(.*) https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2015/(.*) https://www.micro-measurements.com/news
+RedirectMatch /micro-measurements/press/2016/(.*) https://www.micro-measurements.com/news
+Redirect /micro-measurements/press/2017/advanced-sensors-technology-strain-gages/en https://www.micro-measurements.com/press/micro-measurements-announces-successful-integration-advanced-sensors-technology-strain-gage
+Redirect /micro-measurements/press/2017/Global-Market-Introduction-of-Free-Filament-Wire-Strain-Gages-and-Ceramic-Cements-for-Extreme-High-Temperature-Environments/en https://www.micro-measurements.com/press/micro-measurements®-announces-global-market-introduction-free-filament-wire-strain-gages-and
+Redirect /micro-measurements/press/2017/miniature-lightweight-hybrid-sensors-for-force-displacement-pressure-strain-acceleration-measurements/en https://www.micro-measurements.com/press/micro-measurements-introduces-miniature-lightweight-hybrid-sensors-force-displacement-pressure
+Redirect /micro-measurements/press/2017/Pre-attached-Teflon-Leadwire-Option-for-High-Temperature-Experimental-Stress-Analysis/en https://www.micro-measurements.com//press/micro-measurements®-introduces-pre-attached-teflon-leadwire-option-high-temperature
+Redirect /micro-measurements/press/2017/Quick-Turn-Program/en https://www.micro-measurements.com/press/micro-measurements-introduces-worldwide-quick-turn-program
+Redirect /micro-measurements/press/2017/s5060-multi-grid-transducer-class-strain-gage-in-advanced-sensors-technology/en https://www.micro-measurements.com/press/micro-measurements-introduces-transducer-class-multi-grid-strain-sensors-multi-axis-force
+Redirect /micro-measurements/press/2017/S5198-miniature-planar-rosette-strain-gage-pattern-for-PCB-testing/en https://www.micro-measurements.com/press/micro-measurements-announces-global-market-introduction-miniature-planar-rosette-strain-gage
+Redirect /micro-measurements/quality-assurance https://www.micro-measurements.com/knowledge-base/document-library#qual-link
 ...
 ```
 [Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

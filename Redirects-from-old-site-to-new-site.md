@@ -57,7 +57,7 @@
 ```
 
 ### www.vishaypg.com/micro-measurements/ => www.micro-measurements.com
-
+```
 Redirect /micro-measurements https://www.micro-measurements.com
 Redirect /micro-measurements/about-us https://www.micro-measurements.com/about
 Redirect /micro-measurements/applications https://www.micro-measurements.com/applications
@@ -79,5 +79,5 @@ Redirect /micro-measurements/installation-accessories/msds-list https://www.micr
 Redirect /micro-measurements/installation-accessories/protective-coatings https://www.micro-measurements.com/accessories
 Redirect /micro-measurements/installation-accessories/sds-list https://www.micro-measurements.com/safety-data-sheets-sds
 ...
-
+```
 [Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

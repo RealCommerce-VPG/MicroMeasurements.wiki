@@ -110,6 +110,33 @@ Redirect /micro-measurements/stress-analysis-strain-gages/c2a-l2a https://www.mi
 Redirect /micro-measurements/stress-analysis-strain-gages/calculator-list https://www.micro-measurements.com/calculators
 RedirectMatch /micro-measurements/stress-analysis-strain-gages/calculators/ta/(.*) https://www.micro-measurements.com/calculators
 RedirectMatch /micro-measurements/stress-analysis-strain-gages/calculators/tn/(.*) https://www.micro-measurements.com/document-library
+Redirect /micro-measurements/stress-analysis-strain-gages/crack https://www.micro-measurements.com/special-use-sensors
+Redirect /micro-measurements/stress-analysis-strain-gages/delta-rosettes https://www.micro-measurements.com/delta-rosette
+Redirect /micro-measurements/stress-analysis-strain-gages/displacement https://www.micro-measurements.com/special-use-sensors
+Redirect /micro-measurements/stress-analysis-strain-gages/high-temperature https://www.micro-measurements.com/products/high-temperature
+RedirectMatch /micro-measurements/stress-analysis-strain-gages/high-temperature/(.*) https://www.micro-measurements.com/products/high-temperature
+Redirect /micro-measurements/stress-analysis-strain-gages/knowledge-base-list https://www.micro-measurements.com/resources
+Redirect /micro-measurements/stress-analysis-strain-gages/linear-pt015-pt032 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/linear-pt060-pt062 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/linear-pt125-pt187 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/linear-pt250-2 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/Option-SP35-for-CEA-and-WK https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/other-linear-patterns https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/other-rectangular-rosettes https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/other-rosettes https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/other-tee-rosettes https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/pressure https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/rectangular-rosette-0.014to0.030 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/rectangular-rosette-0.031to0.062 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/rectangular-rosette-0.120to0.250 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/residual-stress https://www.micro-measurements.com/special-use-sensors
+Redirect /micro-measurements/stress-analysis-strain-gages/Rosettes-pt062 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/Rosettes-pt120-pt250 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/technotes-list https://www.micro-measurements.com/document-library
+Redirect /micro-measurements/stress-analysis-strain-gages/tee-rosette-0.050to0.062 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/tee-rosette-0.120to0.250 https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/temperature-rtd https://www.micro-measurements.com/products
+Redirect /micro-measurements/stress-analysis-strain-gages/weldable https://www.micro-measurements.com/gages/high-temperature
 ...
 ```
 [Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

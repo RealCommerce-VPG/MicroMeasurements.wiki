@@ -22,6 +22,8 @@ curl -XGET 'localhost:9200/blh/overview/_search?from=10&size=100' -d '
 
 ### Rename collection:
 ```
+[avaitsman@ip-172-31-32-32 ~]$ mongo
+MongoDB shell version: 2.6.12
 earth-1:PRIMARY> use mm
 switched to db mm
 earth-1:PRIMARY>  db.specifications.renameCollection('old_specifications')

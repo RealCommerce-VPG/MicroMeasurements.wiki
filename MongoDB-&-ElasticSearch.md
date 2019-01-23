@@ -20,6 +20,13 @@ curl -XGET 'localhost:9200/blh/overview/_search?from=10&size=100' -d '
 }'
 ```
 
+### Rename collection:
+```
+earth-1:PRIMARY> use mm
+switched to db mm
+earth-1:PRIMARY>  db.specifications.renameCollection('old_specifications')
+```
+
 ---------------------------------------------------------------------------------------
 ### Reference:
 - [Guide](https://medium.com/@xoor/indexing-mongodb-with-elasticsearch-2c428b676343)

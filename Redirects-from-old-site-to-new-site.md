@@ -99,6 +99,17 @@ Redirect /micro-measurements/press/2017/Quick-Turn-Program/en https://www.micro-
 Redirect /micro-measurements/press/2017/s5060-multi-grid-transducer-class-strain-gage-in-advanced-sensors-technology/en https://www.micro-measurements.com/press/micro-measurements-introduces-transducer-class-multi-grid-strain-sensors-multi-axis-force
 Redirect /micro-measurements/press/2017/S5198-miniature-planar-rosette-strain-gage-pattern-for-PCB-testing/en https://www.micro-measurements.com/press/micro-measurements-announces-global-market-introduction-miniature-planar-rosette-strain-gage
 Redirect /micro-measurements/quality-assurance https://www.micro-measurements.com/knowledge-base/document-library#qual-link
+Redirect /micro-measurements/related https://www.micro-measurements.com/resources
+Redirect /micro-measurements/stress-analysis-strain-gages https://www.micro-measurements.com/stress-analysis
+Redirect /micro-measurements/stress-analysis-strain-gages/all-linear-patterns https://www.micro-measurements.com/pca/stress-analysis-gages/linear_patterns
+Redirect /micro-measurements/stress-analysis-strain-gages/all-rectangular-rosette https://www.micro-measurements.com/pca/stress-analysis-gages/rectangular_rosettes
+Redirect /micro-measurements/stress-analysis-strain-gages/all-shear-torque-rosettes https://www.micro-measurements.com//pca/stress-analysis-gages/shear_torque_rosettes
+Redirect /micro-measurements/stress-analysis-strain-gages/all-tee-rosettes https://www.micro-measurements.com/pca/stress-analysis-gages/tee_rosettes
+Redirect /micro-measurements/stress-analysis-strain-gages/appnotes-list https://www.micro-measurements.com/knowledge-base/document-library
+Redirect /micro-measurements/stress-analysis-strain-gages/c2a-l2a https://www.micro-measurements.com/gages/l2a-c2a
+Redirect /micro-measurements/stress-analysis-strain-gages/calculator-list https://www.micro-measurements.com/calculators
+RedirectMatch /micro-measurements/stress-analysis-strain-gages/calculators/ta/(.*) https://www.micro-measurements.com/calculators
+RedirectMatch /micro-measurements/stress-analysis-strain-gages/calculators/tn/(.*) https://www.micro-measurements.com/document-library
 ...
 ```
 [Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

@@ -137,6 +137,14 @@ Redirect /micro-measurements/stress-analysis-strain-gages/tee-rosette-0.050to0.0
 Redirect /micro-measurements/stress-analysis-strain-gages/tee-rosette-0.120to0.250 https://www.micro-measurements.com/stress-analysis
 Redirect /micro-measurements/stress-analysis-strain-gages/temperature-rtd https://www.micro-measurements.com/products
 Redirect /micro-measurements/stress-analysis-strain-gages/weldable https://www.micro-measurements.com/gages/high-temperature
-...
+
+Redirect /micro-measurements/superstock https://www.micro-measurements.com/super-stock
+Redirect /micro-measurements/training-programs https://www.micro-measurements.com/training
+RedirectMatch /micro-measurements/training-programs/(.*) https://www.micro-measurements.com/training
+Redirect /micro-measurements/transducer-class-strain-gages https://www.micro-measurements.com/transducer-class
+RedirectMatch /micro-measurements/transducer-class-strain-gages/(.*) https://www.micro-measurements.com/transducer-class
+Redirect /micro-measurements/university https://www.micro-measurements.com/educators
+RedirectMatch /micro-measurements/university/(.*) https://www.micro-measurements.com/educators
+Redirect /micro-measurements/videos https://www.micro-measurements.com/videos
 ```
 [Configuration manual](https://httpd.apache.org/docs/2.4/rewrite/remapping.html)

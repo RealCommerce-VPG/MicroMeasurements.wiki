@@ -181,6 +181,7 @@ Redirect 301 /micro-measurements/applications/pcb https://www.micro-measurements
 Redirect 301 /micro-measurements/applications/steel https://www.micro-measurements.com/applications/steel
 Redirect 301 /micro-measurements/applications/structural-health https://www.micro-measurements.com/applications/structural-health
 Redirect 301 /micro-measurements/contacts https://www.micro-measurements.com/contact
+RedirectMatch 301 /micro-measurements/contacts/(.*) https://www.micro-measurements.com/contact
 Redirect 301 /micro-measurements/contact-us https://www.micro-measurements.com/contact
 Redirect 301 /micro-measurements/customer-satisfaction https://www.micro-measurements.com/feedback
 Redirect 301 /micro-measurements/databooks https://www.micro-measurements.com/knowledge-base/databooks

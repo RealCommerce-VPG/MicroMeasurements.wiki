@@ -185,6 +185,7 @@ RedirectMatch 301 /micro-measurements/contacts/(.*) https://www.micro-measuremen
 Redirect 301 /micro-measurements/contact-us https://www.micro-measurements.com/contact
 RedirectMatch 301 /micro-measurements/contact-us/(.*) https://www.micro-measurements.com/contact
 Redirect 301 /micro-measurements/customer-satisfaction https://www.micro-measurements.com/feedback
+RedirectMatch 301 /micro-measurements/customer-satisfaction/(.*) https://www.micro-measurements.com/feedback
 Redirect 301 /micro-measurements/databooks https://www.micro-measurements.com/knowledge-base/databooks
 Redirect 301 /micro-measurements/installation-accessories https://www.micro-measurements.com/accessories
 Redirect 301 /micro-measurements/installation-accessories/adhesives https://www.micro-measurements.com/accessories

@@ -57,10 +57,6 @@
 ```
 ### www.vishaypg.com/micro-measurements/ => www.micro-measurements.com
 
-Products redirects (automatically generated - 107 out of 188):
-```
-```
-
 Products redirects (multiple options on MongoDB => manually mapped - 48 out of 188):
 ```
 ```
@@ -104,113 +100,113 @@ Redirect 301 /micro-measurements/list/product-11574 https://www.micro-measuremen
 
 Products redirects (automatically generated - 107 out of 188):
 ```
-Redirect /micro-measurements/list/product-11015 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ba2
-Redirect /micro-measurements/list/product-11016 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741bac
-Redirect /micro-measurements/list/product-11017 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741bab
-Redirect /micro-measurements/list/product-11018 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ba7
-Redirect /micro-measurements/list/product-11019 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ace
-Redirect /micro-measurements/list/product-11020 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741acf
-Redirect /micro-measurements/list/product-11034 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ab4
-Redirect /micro-measurements/list/product-11068 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741989
-Redirect /micro-measurements/list/product-11069 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c7
-Redirect /micro-measurements/list/product-11070 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c2
-Redirect /micro-measurements/list/product-11071 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198b
-Redirect /micro-measurements/list/product-11072 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198c
-Redirect /micro-measurements/list/product-11073 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198d
-Redirect /micro-measurements/list/product-11074 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419cd
-Redirect /micro-measurements/list/product-11075 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741970
-Redirect /micro-measurements/list/product-11076 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d3
-Redirect /micro-measurements/list/product-11077 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b8
-Redirect /micro-measurements/list/product-11078 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f5
-Redirect /micro-measurements/list/product-11079 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741991
-Redirect /micro-measurements/list/product-11080 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741992
-Redirect /micro-measurements/list/product-11093 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419df
-Redirect /micro-measurements/list/product-11094 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741993
-Redirect /micro-measurements/list/product-11095 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741947
-Redirect /micro-measurements/list/product-11096 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741948
-Redirect /micro-measurements/list/product-11097 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741949
-Redirect /micro-measurements/list/product-11098 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194a
-Redirect /micro-measurements/list/product-11099 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d7
-Redirect /micro-measurements/list/product-11100 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741994
-Redirect /micro-measurements/list/product-11104 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741b89
-Redirect /micro-measurements/list/product-11107 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741aca
-Redirect /micro-measurements/list/product-11109 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad2
-Redirect /micro-measurements/list/product-11111 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad6
-Redirect /micro-measurements/list/product-11114 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741b8b
-Redirect /micro-measurements/list/product-11118 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741af1
-Redirect /micro-measurements/list/product-11122 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741995
-Redirect /micro-measurements/list/product-11123 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d8
-Redirect /micro-measurements/list/product-11124 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741973
-Redirect /micro-measurements/list/product-11125 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741974
-Redirect /micro-measurements/list/product-11126 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741975
-Redirect /micro-measurements/list/product-11138 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741a2e
-Redirect /micro-measurements/list/product-11154 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741972
-Redirect /micro-measurements/list/product-11155 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e7
-Redirect /micro-measurements/list/product-11156 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ea
-Redirect /micro-measurements/list/product-11189 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741976
-Redirect /micro-measurements/list/product-11190 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741977
-Redirect /micro-measurements/list/product-11191 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b7
-Redirect /micro-measurements/list/product-11192 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ba
-Redirect /micro-measurements/list/product-11193 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741998
-Redirect /micro-measurements/list/product-11194 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741999
-Redirect /micro-measurements/list/product-11195 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bb
-Redirect /micro-measurements/list/product-11196 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199a
-Redirect /micro-measurements/list/product-11197 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199b
-Redirect /micro-measurements/list/product-11198 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194c
-Redirect /micro-measurements/list/product-11199 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194d
-Redirect /micro-measurements/list/product-11200 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194e
-Redirect /micro-measurements/list/product-11207 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199d
-Redirect /micro-measurements/list/product-11208 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bc
-Redirect /micro-measurements/list/product-11209 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a0
-Redirect /micro-measurements/list/product-11210 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a1
-Redirect /micro-measurements/list/product-11224 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741978
-Redirect /micro-measurements/list/product-11225 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741979
-Redirect /micro-measurements/list/product-11230 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197b
-Redirect /micro-measurements/list/product-11241 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197c
-Redirect /micro-measurements/list/product-11243 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197e
-Redirect /micro-measurements/list/product-11244 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197f
-Redirect /micro-measurements/list/product-11248 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741952
-Redirect /micro-measurements/list/product-11249 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194f
-Redirect /micro-measurements/list/product-11250 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741946
-Redirect /micro-measurements/list/product-11251 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194b
-Redirect /micro-measurements/list/product-11256 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e4
-Redirect /micro-measurements/list/product-11291 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b2
-Redirect /micro-measurements/list/product-11292 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a4
-Redirect /micro-measurements/list/product-11293 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a6
-Redirect /micro-measurements/list/product-11294 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a7
-Redirect /micro-measurements/list/product-11295 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a8
-Redirect /micro-measurements/list/product-11296 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741950
-Redirect /micro-measurements/list/product-11297 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741951
-Redirect /micro-measurements/list/product-11298 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741981
-Redirect /micro-measurements/list/product-11299 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741982
-Redirect /micro-measurements/list/product-11300 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741984
-Redirect /micro-measurements/list/product-11301 https://www.micro-measurements.com/pca/detail/5c49d0b0eaf7657493741bf5
-Redirect /micro-measurements/list/product-11305 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ae
-Redirect /micro-measurements/list/product-11307 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741988
-Redirect /micro-measurements/list/product-11312 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741985
-Redirect /micro-measurements/list/product-11315 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741997
-Redirect /micro-measurements/list/product-11327 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741990
-Redirect /micro-measurements/list/product-11328 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f7
-Redirect /micro-measurements/list/product-11329 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b5
-Redirect /micro-measurements/list/product-11330 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f8
-Redirect /micro-measurements/list/product-11331 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bd
-Redirect /micro-measurements/list/product-11332 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741980
-Redirect /micro-measurements/list/product-11333 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a9
-Redirect /micro-measurements/list/product-11334 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741983
-Redirect /micro-measurements/list/product-11335 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741987
-Redirect /micro-measurements/list/product-11337 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac9
-Redirect /micro-measurements/list/product-11338 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad4
-Redirect /micro-measurements/list/product-11343 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741af0
-Redirect /micro-measurements/list/product-11376 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741945
-Redirect /micro-measurements/list/product-11377 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741953
-Redirect /micro-measurements/list/product-11518 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e3
-Redirect /micro-measurements/list/product-11522 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741a24
-Redirect /micro-measurements/list/product-11523 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741acd
-Redirect /micro-measurements/list/product-11525 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b3
-Redirect /micro-measurements/list/product-11527 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c1
-Redirect /micro-measurements/list/product-11528 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac6
-Redirect /micro-measurements/list/product-11529 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac7
-Redirect /micro-measurements/list/product-11530 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741965
+Redirect 301 /micro-measurements/list/product-11015 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ba2
+Redirect 301 /micro-measurements/list/product-11016 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741bac
+Redirect 301 /micro-measurements/list/product-11017 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741bab
+Redirect 301 /micro-measurements/list/product-11018 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ba7
+Redirect 301 /micro-measurements/list/product-11019 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ace
+Redirect 301 /micro-measurements/list/product-11020 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741acf
+Redirect 301 /micro-measurements/list/product-11034 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ab4
+Redirect 301 /micro-measurements/list/product-11068 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741989
+Redirect 301 /micro-measurements/list/product-11069 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c7
+Redirect 301 /micro-measurements/list/product-11070 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c2
+Redirect 301 /micro-measurements/list/product-11071 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198b
+Redirect 301 /micro-measurements/list/product-11072 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198c
+Redirect 301 /micro-measurements/list/product-11073 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374198d
+Redirect 301 /micro-measurements/list/product-11074 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419cd
+Redirect 301 /micro-measurements/list/product-11075 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741970
+Redirect 301 /micro-measurements/list/product-11076 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d3
+Redirect 301 /micro-measurements/list/product-11077 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b8
+Redirect 301 /micro-measurements/list/product-11078 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f5
+Redirect 301 /micro-measurements/list/product-11079 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741991
+Redirect 301 /micro-measurements/list/product-11080 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741992
+Redirect 301 /micro-measurements/list/product-11093 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419df
+Redirect 301 /micro-measurements/list/product-11094 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741993
+Redirect 301 /micro-measurements/list/product-11095 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741947
+Redirect 301 /micro-measurements/list/product-11096 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741948
+Redirect 301 /micro-measurements/list/product-11097 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741949
+Redirect 301 /micro-measurements/list/product-11098 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194a
+Redirect 301 /micro-measurements/list/product-11099 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d7
+Redirect 301 /micro-measurements/list/product-11100 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741994
+Redirect 301 /micro-measurements/list/product-11104 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741b89
+Redirect 301 /micro-measurements/list/product-11107 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741aca
+Redirect 301 /micro-measurements/list/product-11109 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad2
+Redirect 301 /micro-measurements/list/product-11111 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad6
+Redirect 301 /micro-measurements/list/product-11114 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741b8b
+Redirect 301 /micro-measurements/list/product-11118 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741af1
+Redirect 301 /micro-measurements/list/product-11122 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741995
+Redirect 301 /micro-measurements/list/product-11123 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419d8
+Redirect 301 /micro-measurements/list/product-11124 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741973
+Redirect 301 /micro-measurements/list/product-11125 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741974
+Redirect 301 /micro-measurements/list/product-11126 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741975
+Redirect 301 /micro-measurements/list/product-11138 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741a2e
+Redirect 301 /micro-measurements/list/product-11154 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741972
+Redirect 301 /micro-measurements/list/product-11155 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e7
+Redirect 301 /micro-measurements/list/product-11156 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ea
+Redirect 301 /micro-measurements/list/product-11189 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741976
+Redirect 301 /micro-measurements/list/product-11190 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741977
+Redirect 301 /micro-measurements/list/product-11191 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b7
+Redirect 301 /micro-measurements/list/product-11192 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ba
+Redirect 301 /micro-measurements/list/product-11193 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741998
+Redirect 301 /micro-measurements/list/product-11194 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741999
+Redirect 301 /micro-measurements/list/product-11195 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bb
+Redirect 301 /micro-measurements/list/product-11196 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199a
+Redirect 301 /micro-measurements/list/product-11197 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199b
+Redirect 301 /micro-measurements/list/product-11198 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194c
+Redirect 301 /micro-measurements/list/product-11199 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194d
+Redirect 301 /micro-measurements/list/product-11200 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194e
+Redirect 301 /micro-measurements/list/product-11207 https://www.micro-measurements.com/pca/detail/5c49d0abeaf765749374199d
+Redirect 301 /micro-measurements/list/product-11208 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bc
+Redirect 301 /micro-measurements/list/product-11209 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a0
+Redirect 301 /micro-measurements/list/product-11210 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a1
+Redirect 301 /micro-measurements/list/product-11224 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741978
+Redirect 301 /micro-measurements/list/product-11225 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741979
+Redirect 301 /micro-measurements/list/product-11230 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197b
+Redirect 301 /micro-measurements/list/product-11241 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197c
+Redirect 301 /micro-measurements/list/product-11243 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197e
+Redirect 301 /micro-measurements/list/product-11244 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374197f
+Redirect 301 /micro-measurements/list/product-11248 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741952
+Redirect 301 /micro-measurements/list/product-11249 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194f
+Redirect 301 /micro-measurements/list/product-11250 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741946
+Redirect 301 /micro-measurements/list/product-11251 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf765749374194b
+Redirect 301 /micro-measurements/list/product-11256 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e4
+Redirect 301 /micro-measurements/list/product-11291 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b2
+Redirect 301 /micro-measurements/list/product-11292 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a4
+Redirect 301 /micro-measurements/list/product-11293 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a6
+Redirect 301 /micro-measurements/list/product-11294 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a7
+Redirect 301 /micro-measurements/list/product-11295 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a8
+Redirect 301 /micro-measurements/list/product-11296 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741950
+Redirect 301 /micro-measurements/list/product-11297 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741951
+Redirect 301 /micro-measurements/list/product-11298 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741981
+Redirect 301 /micro-measurements/list/product-11299 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741982
+Redirect 301 /micro-measurements/list/product-11300 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741984
+Redirect 301 /micro-measurements/list/product-11301 https://www.micro-measurements.com/pca/detail/5c49d0b0eaf7657493741bf5
+Redirect 301 /micro-measurements/list/product-11305 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419ae
+Redirect 301 /micro-measurements/list/product-11307 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741988
+Redirect 301 /micro-measurements/list/product-11312 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741985
+Redirect 301 /micro-measurements/list/product-11315 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741997
+Redirect 301 /micro-measurements/list/product-11327 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741990
+Redirect 301 /micro-measurements/list/product-11328 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f7
+Redirect 301 /micro-measurements/list/product-11329 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b5
+Redirect 301 /micro-measurements/list/product-11330 https://www.micro-measurements.com/pca/detail/5c49d0aceaf76574937419f8
+Redirect 301 /micro-measurements/list/product-11331 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419bd
+Redirect 301 /micro-measurements/list/product-11332 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741980
+Redirect 301 /micro-measurements/list/product-11333 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419a9
+Redirect 301 /micro-measurements/list/product-11334 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741983
+Redirect 301 /micro-measurements/list/product-11335 https://www.micro-measurements.com/pca/detail/5c49d0abeaf7657493741987
+Redirect 301 /micro-measurements/list/product-11337 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac9
+Redirect 301 /micro-measurements/list/product-11338 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ad4
+Redirect 301 /micro-measurements/list/product-11343 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741af0
+Redirect 301 /micro-measurements/list/product-11376 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741945
+Redirect 301 /micro-measurements/list/product-11377 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741953
+Redirect 301 /micro-measurements/list/product-11518 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419e3
+Redirect 301 /micro-measurements/list/product-11522 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741a24
+Redirect 301 /micro-measurements/list/product-11523 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741acd
+Redirect 301 /micro-measurements/list/product-11525 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419b3
+Redirect 301 /micro-measurements/list/product-11527 https://www.micro-measurements.com/pca/detail/5c49d0abeaf76574937419c1
+Redirect 301 /micro-measurements/list/product-11528 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac6
+Redirect 301 /micro-measurements/list/product-11529 https://www.micro-measurements.com/pca/detail/5c49d0afeaf7657493741ac7
+Redirect 301 /micro-measurements/list/product-11530 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741965
 ```
 
 General redirects:

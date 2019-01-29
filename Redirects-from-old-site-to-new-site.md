@@ -257,7 +257,22 @@ Redirect 301 /micro-measurements/list/product-11529 https://www.micro-measuremen
 Redirect 301 /micro-measurements/list/product-11530 https://www.micro-measurements.com/pca/detail/5c49d0aaeaf7657493741965
 ```
 
-General redirects:
+General redirects - mapped but missing on new MM:
+```
+Redirect 301 /micro-measurements/applications/pcb https://www.micro-measurements.com/pcb
+Redirect 301 /micro-measurements/customer-satisfaction https://www.micro-measurements.com/feedback
+RedirectMatch 301 /micro-measurements/customer-satisfaction/(.*) https://www.micro-measurements.com/feedback
+```
+
+General redirects - mapped to default:
+```
+
+Redirect 301 /micro-measurements/press/2017/StrainSmart-9000-Data-Acquisition-Software/en https://www.micro-measurements.com/news
+Redirect 301 /micro-measurements/stress-analysis-strain-gages/c5k-c4a https://www.micro-measurements.com/stress-analysis
+Redirect 301 /micro-measurements/stress-analysis-strain-gages/instruction-list https://www.micro-measurements.com/stress-analysis
+```
+
+General redirects - valid:
 ```
 Redirect 301 /micro-measurements https://www.micro-measurements.com
 Redirect 301 /micro-measurements/about-us https://www.micro-measurements.com/about
@@ -266,15 +281,12 @@ Redirect 301 /micro-measurements/applications/aluminum https://www.micro-measure
 Redirect 301 /micro-measurements/applications/composites https://www.micro-measurements.com/applications/composite-content
 Redirect 301 /micro-measurements/applications/concrete-rock https://www.micro-measurements.com/applications/concrete
 Redirect 301 /micro-measurements/applications/glass https://www.micro-measurements.com/applications/glass
-Redirect 301 /micro-measurements/applications/pcb https://www.micro-measurements.com/pcb
 Redirect 301 /micro-measurements/applications/steel https://www.micro-measurements.com/applications/steel
 Redirect 301 /micro-measurements/applications/structural-health https://www.micro-measurements.com/applications/structural-health
 Redirect 301 /micro-measurements/contacts https://www.micro-measurements.com/contact
 RedirectMatch 301 /micro-measurements/contacts/(.*) https://www.micro-measurements.com/contact
 Redirect 301 /micro-measurements/contact-us https://www.micro-measurements.com/contact
 RedirectMatch 301 /micro-measurements/contact-us/(.*) https://www.micro-measurements.com/contact
-Redirect 301 /micro-measurements/customer-satisfaction https://www.micro-measurements.com/feedback
-RedirectMatch 301 /micro-measurements/customer-satisfaction/(.*) https://www.micro-measurements.com/feedback
 Redirect 301 /micro-measurements/databooks https://www.micro-measurements.com/knowledge-base/databooks
 Redirect 301 /micro-measurements/installation-accessories https://www.micro-measurements.com/accessories
 Redirect 301 /micro-measurements/installation-accessories/adhesives https://www.micro-measurements.com/accessories

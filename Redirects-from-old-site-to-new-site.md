@@ -59,6 +59,54 @@
 
 Products redirects (multiple options on MongoDB => manually mapped - 48 out of 188):
 ```
+Redirect 301 /micro-measurements/list/product-11008 https://www.micro-measurements.com/pca/accessories/surface_cleaning
+Redirect 301 /micro-measurements/list/product-11010 https://www.micro-measurements.com/pca/accessories/adhesives
+Redirect 301 /micro-measurements/list/product-11011 https://www.micro-measurements.com/pca/ae-10
+Redirect 301 /micro-measurements/list/product-11012 https://www.micro-measurements.com/pca/ae-15
+Redirect 301 /micro-measurements/list/product-11013 https://www.micro-measurements.com/pca/610
+Redirect 301 /micro-measurements/list/product-11014 https://www.micro-measurements.com/pca/600
+Redirect 301 /micro-measurements/list/product-11021 https://www.micro-measurements.com/pca/accessories/installation_tools
+Redirect 301 /micro-measurements/list/product-11022 https://www.micro-measurements.com/pca/accessories/bondable_terminals
+Redirect 301 /micro-measurements/list/product-11023 https://www.micro-measurements.com/pca/accessories/solders_and_accessories
+Redirect 301 /micro-measurements/list/product-11024 https://www.micro-measurements.com/pca/accessories/wires_and_cables
+Redirect 301 /micro-measurements/list/product-11026 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11027 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11028 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11029 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11030 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11031 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11032 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11033 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11035 https://www.micro-measurements.com/pca/m-coat
+Redirect 301 /micro-measurements/list/product-11039 https://www.micro-measurements.com/pca/accessories/application_kits
+Redirect 301 /micro-measurements/list/product-11040 https://www.micro-measurements.com/pca/mak-1
+Redirect 301 /micro-measurements/list/product-11041 https://www.micro-measurements.com/pca/accessories/precision_resistors
+Redirect 301 /micro-measurements/list/product-11042 https://www.micro-measurements.com/pca/accessories/bridge_completion_modules
+Redirect 301 /micro-measurements/list/product-11101 https://www.micro-measurements.com/pca/denex
+Redirect 301 /micro-measurements/list/product-11102 https://www.micro-measurements.com/pca/p3
+Redirect 301 /micro-measurements/list/product-11108 https://www.micro-measurements.com/pca/h-cement
+Redirect 301 /micro-measurements/list/product-11110 https://www.micro-measurements.com/pca/pbx
+Redirect 301 /micro-measurements/list/product-11112 https://www.micro-measurements.com/pca/accessories/adhesives
+Redirect 301 /micro-measurements/list/product-11113 https://www.micro-measurements.com/pca/accessories/protective_coatings
+Redirect 301 /micro-measurements/list/product-11115 https://www.micro-measurements.com/pca/accessories/protective_coatings
+Redirect 301 /micro-measurements/list/product-11117 https://www.micro-measurements.com/pca/accessories/protective_coatings
+Redirect 301 /micro-measurements/list/product-11257 https://www.micro-measurements.com/pca/detail/5c49d0b0eaf7657493741c29
+Redirect 301 /micro-measurements/list/product-11262 https://www.micro-measurements.com/instruments
+Redirect 301 /micro-measurements/list/product-11271 https://www.micro-measurements.com/pca/instruments/digital_data_systems
+Redirect 301 /micro-measurements/list/product-11272 https://www.micro-measurements.com/pca/detail/5c49d0b0eaf7657493741c1a
+Redirect 301 /micro-measurements/list/product-11302 https://www.micro-measurements.com/pca/instruments/special_purpose_equipment
+Redirect 301 /micro-measurements/list/product-11321 https://www.micro-measurements.com/pca/stress-analysis-gages/linear_patterns
+Redirect 301 /micro-measurements/list/product-11322 https://www.micro-measurements.com/pca/stress-analysis-gages/tee_rosettes
+Redirect 301 /micro-measurements/list/product-11323 https://www.micro-measurements.com/pca/stress-analysis-gages/rectangular_rosette
+Redirect 301 /micro-measurements/list/product-11324 https://www.micro-measurements.com/pca/stress-analysis-gages/shear_torque_rosettes
+Redirect 301 /micro-measurements/list/product-11325 https://www.micro-measurements.com/pca/stress-analysis-gages/delta_rosettes
+Redirect 301 /micro-measurements/list/product-11373 https://www.micro-measurements.com/pca/instruments/digital_data_systems
+Redirect 301 /micro-measurements/list/product-11516 https://www.micro-measurements.com/special-use-sensors
+Redirect 301 /micro-measurements/list/product-11519 https://www.micro-measurements.com/gages/high-temperature
+Redirect 301 /micro-measurements/list/product-11521 https://www.micro-measurements.com/pca/crack
+Redirect 301 /micro-measurements/list/product-11524 https://www.micro-measurements.com/special-use-sensors
+Redirect 301 /micro-measurements/list/product-11532 https://www.micro-measurements.com/pca/gages/high-temperature
+Redirect 301 /micro-measurements/list/product-11533 https://www.micro-measurements.com/pca/gages/high-temperature
 ```
 
 Products redirects (missing on MongoDB => set to default page - 33 out of 188):

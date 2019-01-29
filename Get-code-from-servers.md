@@ -2,13 +2,13 @@
  - SSH 54.203.154.47
  - `www`
  - `./backup_mm.sh`
- - On local PC: `scp avaitsman@dev-web:/data/tmp/mm.tar.gz .` 
+ - On local PC: `scp avaitsman@dev-web:/data/tmp/mm_dev.tar.gz .` 
 
 ### STG web:
  - SSH 52.11.117.143
  - `www`
  - `./backup_mm.sh`
- - On local PC: `scp avaitsman@stg-web:/tmp/mm.tar.gz .` 
+ - On local PC: `scp avaitsman@stg-web:/tmp/mm_stg.tar.gz .` 
 
 ### PROD web:
  - SSH 52.11.117.143

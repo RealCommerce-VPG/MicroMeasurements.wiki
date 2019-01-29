@@ -63,39 +63,39 @@ Products redirects (multiple options on MongoDB => manually mapped - 48 out of 1
 
 Products redirects (missing on MongoDB => set to default page - 33 out of 188):
 ```
-Redirect 301 /micro-measurements/list/product-11004 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11036 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11037 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11038 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11120 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11350 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11364 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11365 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11366 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11367 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11368 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11369 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11370 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11371 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11372 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11403 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11404 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11405 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11517 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11520 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11526 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11554 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11555 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11556 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11557 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11558 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11559 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11560 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11561 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11562 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11563 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11565 https://www.micro-measurements.com/pca/
-Redirect 301 /micro-measurements/list/product-11574 https://www.micro-measurements.com/pca/
+Redirect 301 /micro-measurements/list/product-11004 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11036 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11037 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11038 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11120 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11350 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11364 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11365 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11366 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11367 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11368 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11369 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11370 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11371 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11372 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11403 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11404 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11405 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11517 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11520 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11526 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11554 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11555 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11556 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11557 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11558 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11559 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11560 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11561 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11562 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11563 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11565 https://www.micro-measurements.com/pca
+Redirect 301 /micro-measurements/list/product-11574 https://www.micro-measurements.com/pca
 ```
 
 Products redirects (automatically generated - 107 out of 188):

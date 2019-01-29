@@ -8,7 +8,7 @@
  - SSH stg-web
  - `www`
  - `./backup_mm.sh`
- - On local PC: `scp avaitsman@stg-web:/tmp/mm_stg.tar.gz .` 
+ - On local PC: `scp avaitsman@stg-web:/data/tmp/mm_stg.tar.gz .` 
 
 ### PROD web:
  - SSH prod-web

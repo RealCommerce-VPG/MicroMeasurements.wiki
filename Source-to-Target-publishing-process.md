@@ -1,6 +1,6 @@
 ### Drupal site - default DB:
 
-- On both sites verify/install Drush 8.1.6: `sudo composer require drush/drush:8.1.6`
+- On both sites verify/[install](https://docs.drush.org/en/7.x/install) Drush 8.1.6.
 - Backup source: 
  **`drush sql-dump --data-only --extra='--replace --skip-comments' > mm.sql`**
 - Restore target site, import DB: 

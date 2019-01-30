@@ -10,6 +10,7 @@
 - For BLH:
 ` /usr/local/bin/mongo-connector -m localhost:27017 -t localhost:9200 -d elastic2_doc_manager -a vpg -p vpgtech -v -n blh.overview,blh.specifications`
 
+Note: Output is logged into `~/mongo-connector.log`
 
 ### ES queries examples:
 `curl http://localhost:9200/_cat/indices`

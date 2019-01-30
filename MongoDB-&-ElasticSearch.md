@@ -5,7 +5,10 @@
 `mongoimport --db dbName --collection collectionName --file /path/to/file.json`
 
 ### Replicate indices from MongoDB into ElasticSearch:
+- For VPGT:
 ` /usr/local/bin/mongo-connector -m localhost:27017 -t localhost:9200 -d elastic2_doc_manager -a vpg -p vpgtech -v -n vpgt.overview,vpgt.specifications`
+- For BLH:
+` /usr/local/bin/mongo-connector -m localhost:27017 -t localhost:9200 -d elastic2_doc_manager -a vpg -p vpgtech -v -n blh.overview,blh.specifications`
 
 
 ### ES queries examples:

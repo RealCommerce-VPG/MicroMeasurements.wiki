@@ -12,7 +12,7 @@ Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### Drupal site - PCA DB:
 
-- On both sites verify/install Drush 8.1.6: `sudo composer require drush/drush:8.1.6`
+- On both sites verify/install Drush 8.1.6.
 - Backup source: 
   **`drush sql-dump --database=pca_lookup > pca.sql`**
 - Restore target site, import DB: 

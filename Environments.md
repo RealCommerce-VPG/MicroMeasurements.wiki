@@ -1,6 +1,6 @@
 
-### Serves (North Virginia on AWS):
-- Dev:
+### Serves:
+- Dev (North Virginia on AWS):
   - Web: 54.203.154.47
   - App: 54.244.151.130
   - Auth: 52.36.162.139

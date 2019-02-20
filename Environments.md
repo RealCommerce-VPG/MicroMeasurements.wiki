@@ -1,9 +1,9 @@
 
 ### Serves:
 - Dev (North Virginia on AWS):
-  - Web: 54.203.154.47
-  - App: 54.244.151.130
-  - Auth: 52.36.162.139
+  - Web: 54.203.154.47 `bluejay.vpg-web.com`
+  - App: 54.244.151.130 `54.244.151.130`
+  - Auth: 52.36.162.139 `rocketred.vpg-web.com` 
   - MongoDB replica: `jle`
 
 - Staging (North Virginia on AWS):

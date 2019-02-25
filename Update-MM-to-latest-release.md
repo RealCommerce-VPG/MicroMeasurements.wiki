@@ -1,10 +1,14 @@
 Note: Before upgrade, need to understand from PM what has changed exactly.
 Usually, code and Drupal main DB gets updated. Mongo and PCA lookup changes are more rear.
 
+MM folder:
+- Dev, STG: `/var/www/html/mm_latest`
+- PROD: `/var/www/html/mm`
+
 ### Code update:
 
-1. `cd /var/www/html/mm`
-2. `./update.sh`
+1. `cd` to MM folder.
+2. Run `update.sh`
 
 
 ### DBs update:

@@ -29,9 +29,8 @@ For example: `http://prod-auth:9200/vpgt`
 For example: http://prod-auth:9200/vpgt/_search?q=1004
 - Search for string on specific param: `http://[ES server ip]:9200/[index name]/_search?q=[param name]:[some string]`
 For example: http://prod-auth:9200/vpgt/_search?q=name:KSR
-
-[Useful guide](https://dzone.com/articles/23-useful-elasticsearch-example-queries)
 ```
+[Useful guide](https://dzone.com/articles/23-useful-elasticsearch-example-queries)
 
 ### Rename collection:
 ```

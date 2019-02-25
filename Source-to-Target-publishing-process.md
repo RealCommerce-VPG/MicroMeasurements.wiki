@@ -19,9 +19,6 @@ Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
   **`drush sql-cli --database=pca_lookup < pca.sql`**
 - Flash caches.
 
-Note: PCA lookup is static table that my change when data is imported into Mongo.
-Therefore, it can be transferred as a whole (without the **--extra='--replace'**).
-
 Reference: [MySqlDump](https://dev.mysql.com/doc/refman/5.5/en/mysqldump.html)
 
 ### MongoDB:
